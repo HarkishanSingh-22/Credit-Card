@@ -1,0 +1,11 @@
+input::placeholder{
+    color: rgb(161, 161, 161);
+}
+input{
+    color: #000;
+}
+.Result-text{
+    color: rgb(0, 0, 0);
+    font-size: 1rem;
+    font-weight: 500;
+}
